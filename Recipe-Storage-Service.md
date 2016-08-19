@@ -23,3 +23,19 @@ if the name of the recipe contains the word "*ragù*", the recipe can be searche
 * preparation_instructions: the preparation instructions
 * author: the author of the recipe (or the id of the author)
  
+#The methods
+```Recipe storeRecipe(Recipe recipe)```  
+Stores the recipe in the database.  
+
+```List<Recipe> getRecipes(String searchterm, String author)```  
+Get all recipes of the specified author containting the *searchterm* in their name. If the author is 'null' all recipes are scanned.
+
+```Recipe getRecipeById(int recipe_id)```  
+Gets a recipe by its id.  
+
+```Recipe addIngredient(Recipe rec, Ingredient ingr)```  
+Adds the ingredient *ingr* to the recipe *rec* and returns the updated recipe. Adding an ingredient also updates the kcal 
+field of the recipe. 
+
+```Recipe removeIngredient(Recipe rec, Ingredient ingr)```  
+Removes the ingredient *ingr* from the recipe *rec* and returns the updated recipe. Removing an ingredient also updates the kcal field of the recipe. 
