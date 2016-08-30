@@ -13,6 +13,20 @@ The  *Ingredient* is a product which is used in a certain quantity to prepare a 
 * serving_size_unit: the unit in which the quantity of the product is measured
 * serving_weight: the weight of the product in gram
 
+```
+<xs:complexType name="ingredient">
+    <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="brand" type="xs:string"/>
+        <xs:element name="kcal" type="xs:double"/>
+        <xs:element name="serving_size_quantity" type="xs:double"/>
+        <xs:element name="serving_size_unit" type="xs:string"/>
+        <xs:element name="serving_weight" type="xs:int"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:int"/>
+</xs:complexType>
+```  
+
 ##Recipe
 The *Recipe* contains information about a meal:
 * id: an unique id
@@ -23,7 +37,21 @@ if the name of the recipe contains the word "*ragù*", the recipe can be searche
 * num_servings: the number of servings
 * ingredients: a list of *Ingredients* needed for preparing the recipe
 * preparation_instructions: the preparation instructions
-* author: the author of the recipe (or the id of the author)
+* author: the author of the recipe (or the id of the author)  
+
+```
+<xs:complexType name="recipe">
+    <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="kcal" type="xs:double"/>
+        <xs:element name="num_servings" type="xs:int"/>
+        <xs:element name="ingredients" type="ingredient" maxOccurs="unbounded" minOccurs="0"/>
+        <xs:element name="preparation_instructions" type="xs:string"/>
+        <xs:element name="author" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:int"/>
+</xs:complexType>
+```  
  
 #The methods
 ```Recipe storeRecipe(Recipe recipe)```  
