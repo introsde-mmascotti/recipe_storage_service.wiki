@@ -33,7 +33,7 @@ The *Recipe* contains information about a meal:
 * name: the name of the recipe
 * db_name: the name of the recipe without special characters to facilitate database searches, for example 
 if the name of the recipe contains the word "*ragù*", the recipe can be searched by typing "*ragu*" (without the accent)
-* kcal: the calory of the entire recipe, for all servings
+* kcal: the calories of the entire recipe, for all servings
 * num_servings: the number of servings
 * ingredients: a list of *Ingredients* needed for preparing the recipe
 * preparation_instructions: the preparation instructions
