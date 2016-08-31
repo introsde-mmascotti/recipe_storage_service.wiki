@@ -1,7 +1,7 @@
 #Recipe Storage Service
 The purpose of this webservice is storing recipes in a database and retrieving them.
 
-#The objects
+#Objects
 
 ## Ingredient
 The  *Ingredient* is a product which is used in a certain quantity to prepare a *Recipe*. It has the following fields:  
@@ -53,7 +53,7 @@ if the name of the recipe contains the word "*ragù*", the recipe can be searche
 </xs:complexType>
 ```  
  
-#The methods
+#Methods
 ```Recipe storeRecipe(Recipe recipe)```  
 Stores the recipe in the database.  
 
