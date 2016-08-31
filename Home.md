@@ -1,5 +1,8 @@
 #Recipe Storage Service
-The purpose of this webservice is storing recipes in a database and retrieving them.
+The purpose of this webservice is storing recipes in a database and retrieving them.  
+
+## WSDL location 
+``` https://isdemm-recipe-storage-service.herokuapp.com?wsdl ```   
 
 #Objects
 
